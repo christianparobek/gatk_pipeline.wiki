@@ -4,6 +4,6 @@ I am going to keep a record of my main WGS analysis pipeline on this wiki. Will 
 * [Bowtie2](https://github.com/parasitehunter/gatk_pipeline/wiki/Bowtie2)
 * [Picard MergeSamFiles](https://github.com/parasitehunter/gatk_pipeline/wiki/MergeSamFiles)
 * [Picard MarkDuplicates](https://github.com/parasitehunter/gatk_pipeline/wiki/MarkDuplicates)
-* GATK RealignerTargetCreator
-* GATK IndelRealigner
+* [GATK RealignerTargetCreator](https://github.com/parasitehunter/gatk_pipeline/wiki/RealignerTargetCreator)
+* [GATK IndelRealigner](https://github.com/parasitehunter/gatk_pipeline/wiki/IndelRealigner)
 * GATK UnifiedGenotyper
