@@ -1,6 +1,6 @@
-**Welcome to my GATK Pipeline**
+**WGS Pipeline with GATK Variant Calling**
 
-I am going to keep a record of my main WGS analysis pipeline on this wiki. The goal here is to provide a reproducible and transparent record of my code. Below is an ordered list of the methods deployed in this pipeline:
+I am going to keep descriptive details of my Bowtie2 + GATK alignment and variant-calling pipeline here. This should provide a reproducible and transparent record of what we're doing. Below is an ordered list of the methods deployed in this pipeline:
 
 1. [FASTQ Splitting by Lane](https://github.com/parasitehunter/gatk_pipeline/wiki/SplittingByLane)
 * [Bowtie2 Alignment](https://github.com/parasitehunter/gatk_pipeline/wiki/Bowtie2)
