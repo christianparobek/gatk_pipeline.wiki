@@ -2,8 +2,8 @@
 
 I am going to keep a record of my main WGS analysis pipeline on this wiki. Will provide a reproducible and transparent record of my analyses. Below is a list of the methods deployed in this pipeline:
 * [Bowtie2](https://github.com/parasitehunter/gatk_pipeline/wiki/Bowtie2)
-* Picard [MergeSamFiles](https://github.com/parasitehunter/gatk_pipeline/wiki/MergeSamFiles)
-* Picard MarkDuplicates
+* [Picard MergeSamFiles](https://github.com/parasitehunter/gatk_pipeline/wiki/MergeSamFiles)
+* [Picard MarkDuplicates](https://github.com/parasitehunter/gatk_pipeline/wiki/MarkDuplicates)
 * GATK RealignerTargetCreator
 * GATK IndelRealigner
 * GATK UnifiedGenotyper
