@@ -4,10 +4,10 @@ This is the page where I will be documenting the WGS pipeline for my parasite ge
 
 The pipeline will necessarily contain many components. Each of these are documented here, with links to their own page. Pages for each of the individual steps will detail why and how this step is employed, as well as idiosyncrasies and important notes.
 
-Bowtie2
-Picard MergeSamFiles
-Picard MarkDuplicates
-GATK RealignerTargetCreator
-GATK IndelRealigner
-GATK BaseRecalibrator
-GATK UnifiedGenotyper
+* Bowtie2
+* Picard MergeSamFiles
+* Picard MarkDuplicates
+* GATK RealignerTargetCreator
+* GATK IndelRealigner
+* GATK BaseRecalibrator
+* GATK UnifiedGenotyper
