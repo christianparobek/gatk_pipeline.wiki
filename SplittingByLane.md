@@ -2,7 +2,7 @@ Even before alignment, we need to make sure that aligning only one read group at
 
 > ``for j in `cat filenames.txt` ``  
 > `do`  
-> `awk 'BEGIN {FS = ":"} {lane= ; print > "lane."lane".fastq" ; for (i = 1; i <= 3; i++) {getline ; print > "lane."lane".fastq"}}' < $j.fastq`  
+> `awk 'BEGIN {FS = ":"} {lane=$4 ; print > "lane."lane".fastq" ; for (i = 1; i <= 3; i++) {getline ; print > "lane."lane".fastq"}}' < $j.fastq`  
 > `mv lane.1.fastq $j-lane1.fastq`  
 > `mv lane.2.fastq $j-lane2.fastq`  
 > `done`
