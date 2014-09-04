@@ -8,4 +8,5 @@ I am going to keep descriptive details of my Bowtie2 + GATK alignment and varian
 * [Picard MarkDuplicates](https://github.com/parasitehunter/gatk_pipeline/wiki/MarkDuplicates)
 * [GATK RealignerTargetCreator](https://github.com/parasitehunter/gatk_pipeline/wiki/RealignerTargetCreator)
 * [GATK IndelRealigner](https://github.com/parasitehunter/gatk_pipeline/wiki/IndelRealigner)
+* [GATK BaseQualityScoreRealignment](https://github.com/parasitehunter/gatk_pipeline/wiki/BaseQualityScoreRealignment)
 * [GATK UnifiedGenotyper](https://github.com/parasitehunter/gatk_pipeline/wiki/UnifiedGenotyper)
