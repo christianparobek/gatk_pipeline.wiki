@@ -1,0 +1,1 @@
+Bowtie2 is the recommended aligner, by our collaborators (JB, DD). I recently realized it is possible to create SAM/BAM header information directly using Bowtie2. This will be much cleaner than adding the information later using something like Picard's AddOrReplaceReadGroups. DD recommends running Bowtie2 with default sensitivity settings.
