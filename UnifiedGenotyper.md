@@ -1,5 +1,4 @@
-[Link to GATK's `UnifiedGenotyper` "best practices".](http://www.broadinstitute.org/gatk//events/2038/GATKwh0-BP-5-Variant_calling.pdf)
-
+[Link to GATK's `UnifiedGenotyper` "best practices".](http://www.broadinstitute.org/gatk//events/2038/GATKwh0-BP-5-Variant_calling.pdf)  
 [Link to `UnifiedGenotyper` manual.](http://www.broadinstitute.org/gatk/gatkdocs/org_broadinstitute_sting_gatk_walkers_genotyper_UnifiedGenotyper.html)
 
 As of now (August 2014), the `UnifiedGenotyer` is the variant caller of choice for haploid genomes. This approach "calls SNPs and indels separately by considering each variant locus independently." GATK is also developing the `HaplotypeCaller`, which "calls SNPs, indels, and some SVs simultaneously by performing a local _de-novo_ assembly." While the `HaplotypeCaller` is recommended over `UnifiedGenotyper` for diploid applications, GATK still recommends `UnifiedGenotyper` for haploid genomes. Because of this, we need to separately and explicitly call SNPs and indels.
