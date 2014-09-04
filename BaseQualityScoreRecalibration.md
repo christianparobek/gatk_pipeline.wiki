@@ -4,3 +4,5 @@
 This module recalibrates base qualities after analyzing covariates that could influence base quality - for example position within the read and dinucleotide identity. 
 
 We are still unsure about using GATK's Base Quality Score Recalibration module. Our primary consern is the need for a list of well-validated variants. Ideally, most of the _real_ variation in our Cambodian population should be described by that list.
+
+I believe having `Rscript` in path is a dependency for the `-plots` flag.
