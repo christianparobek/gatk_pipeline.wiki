@@ -1,7 +1,7 @@
 **Welcome to my GATK Pipeline**
 
 I am going to keep a record of my main WGS analysis pipeline on this wiki. Will provide a reproducible and transparent record of my analyses. Below is a list of the methods deployed in this pipeline:
-* [FASTQ Splitting by Lane](https://github.com/parasitehunter/gatk_pipeline/wiki/Splitting By Lane)
+* [FASTQ Splitting by Lane](https://github.com/parasitehunter/gatk_pipeline/wiki/Splitting_By_Lane)
 * [Bowtie2](https://github.com/parasitehunter/gatk_pipeline/wiki/Bowtie2)
 * [Picard MergeSamFiles](https://github.com/parasitehunter/gatk_pipeline/wiki/MergeSamFiles)
 * [Picard MarkDuplicates](https://github.com/parasitehunter/gatk_pipeline/wiki/MarkDuplicates)
