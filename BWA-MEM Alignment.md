@@ -1,0 +1,3 @@
+We are trying out BWA-MEM because Bowtie2 mapping is calling >75% reads MQ=0. That's a problem. I'm not sure whether BWA-MEM will clear up this probem (I doubt it), but it may be good to use anyway.
+
+[According to Heng Li](http://lh3lh3.users.sourceforge.net/download/mem-poster.pdf), end-to-end alignment was developed for and worked well for truly short reads (35bp). With increasing read length, structural variants and large indels can interfere with the end-to-end alignment process. BWA-MEM automatically chooses between end-to-end and local alignments.
