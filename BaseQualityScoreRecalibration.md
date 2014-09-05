@@ -1,3 +1,5 @@
+UPDATE: JB thinks that we shouldn't do BQSR at this point. DN's 2012 callset doesn't include the vars, so we'd have to mask those out. Also, our bug has a 10x higher mutation rate than human, so more of the variants that BQSR would call false are actually probably real.
+
 [Link to GATK BQSR "best practices".](http://www.broadinstitute.org/gatk//events/2038/GATKwh0-BP-3-Base_recalibration.pdf)  
 [Link to BQSR documentation.](http://gatkforums.broadinstitute.org/discussion/44/base-quality-score-recalibration-bqsr)
 
