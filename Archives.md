@@ -1,4 +1,4 @@
 These are the programs I considered using in the pipeline but didn't for one reason or another.
-* [BWA_MEM](https://github.com/parasitehunter/gatk_pipeline/wiki/BWA_MEM)
-* [GATK BQSR](https://github.com/parasitehunter/gatk_pipeline/wiki/BQSR)
-* [GATK VQSR](https://github.com/parasitehunter/gatk_pipeline/wiki/VQSR)
+* [BWA_MEM](https://github.com/parasitehunter/gatk_pipeline/wiki/BWA_MEM) - We considered using this when we thought that Bowtie2 was causing causing problems with the mapping quality of reads. However, now that we know that all those MQ=0 reads were just the human reads that weren't aligning, we're sticking to Bowtie2 for now.
+* [GATK BQSR](https://github.com/parasitehunter/gatk_pipeline/wiki/BQSR) - Base quality score recalibration would be a great thing to use. However, we're not confident yet in the published variants, which are key for this process. DN published a small but well-done set of variants in 2012, but these didn't include some tricky regions, which could figure importantly in these calculations.
+* [GATK VQSR](https://github.com/parasitehunter/gatk_pipeline/wiki/VQSR) - Variant recalibration proves even more difficult than BQSR with our organism since there aren't enough genomes out there for both training and calibration.
