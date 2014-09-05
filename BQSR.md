@@ -3,7 +3,7 @@ UPDATE: JB thinks that we shouldn't do BQSR at this point. DN's 2012 callset doe
 [Link to GATK BQSR "best practices".](http://www.broadinstitute.org/gatk//events/2038/GATKwh0-BP-3-Base_recalibration.pdf)  
 [Link to BQSR documentation.](http://gatkforums.broadinstitute.org/discussion/44/base-quality-score-recalibration-bqsr)
 
-This module recalibrates base qualities after analyzing covariates that could influence base quality - for example position within the read and dinucleotide identity. 
+Base Quality Score Recalibration (BQSR) modifies base qualities after analyzing covariates that could influence base quality - for example position within the read and dinucleotide identity. 
 
 We are still unsure about using GATK's Base Quality Score Recalibration module. Our primary consern is the need for a list of well-validated variants. Ideally, most of the _real_ variation in our Cambodian population should be described by that list.
 
