@@ -1,3 +1,10 @@
-We are trying out BWA-MEM because Bowtie2 mapping is calling >75% reads MQ=0. That's a problem. I'm not sure whether BWA-MEM will clear up this probem (I doubt it), but it may be good to use anyway.
+We initially tried out the newly released (ca 2013) BWA_MEM because we were loosing >75% of our reads to the MQ=0 filter within GATK. We thought it might be due to funky BT2 mapping qualities (which, in fact, aren't as funky in BT2 compared to BT1). However, when we delved deeper, it turns out that the sample we were analyzing, OM012, had a Pv:human ratio of 25% only, so this loss is in fact expected. In the process we learned that the BT2 and BWA aligners keep unmapped reads in the SAM/BAM file. Samples that are more human-depleted should perform better on this filter.
+
+Even though BWA_MEM didn't solve our MQ=0 problem, we decided to test it head-to-head against BWA. I aligned OM012 lanes 1 and 2 using either BT2 or BWA_MEM, followed by merging, sorting, deduping, realignment, and SNP-calling. Finally, I compared the following BAM files:
+* BT2 pre-realignment (post-lane-merge)
+* BT2 post-realignment
+* BWA pre-realignment (post-lane-merge)
+* BWA post-realignment
+Here are some examples of what we found:
 
 [According to Heng Li](http://lh3lh3.users.sourceforge.net/download/mem-poster.pdf), end-to-end alignment was developed for and worked well for truly short reads (35bp). With increasing read length, structural variants and large indels can interfere with the end-to-end alignment process. BWA-MEM automatically chooses between end-to-end and local alignments.
