@@ -11,6 +11,8 @@ I aligned OM012 lanes 1 and 2 using either BT2 or BWA_MEM (default settings for 
 * BWA pre-realignment (post-lane-merge)
 * BWA post-realignment
 
+Visually scanning across the genomes, BT2 consistently seems to miss deletions in the sample (relative to Sal1) that BWA_MEM detects. For example chr01:124650, chr01:219061, [chr01:400200](https://drive.google.com/file/d/0B6__anJuU-rcZ2ktbHFEem9OTW8/edit?usp=sharing). In many of these and other cases, SNPs crop up around the indel site in the BT2 alignments (even in the realigned BT2 file) but not in the BWA alignments. This seems to be because BWA_MEM does a better job of dealing with the indel (even prior to indel realignment) than BT2 does.
+
 Interestingly, the BT2 VCF has ~50K SNP entries, while the BWA_MEM VCF has ~56K entries (this is just on chr01-14). Upon comparing the two VCF files `vcftools --vcf bt2.vcf --diff bwa_mem.vcf --out compare.txt`, VCFtools found that 43321 SNPs are common to both methods, 7014 SNPs are unique to the BT2 alignment, and 12803 SNPs are unique to the BWA_MEM alignment.
 
 Among the SNPs that are unique to BT2, 
