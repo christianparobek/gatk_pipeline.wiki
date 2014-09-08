@@ -5,7 +5,7 @@ We initially tried out the newly released (ca 2013) BWA_MEM because we were loos
 Even though BWA_MEM didn't solve our MQ=0 problem, we decided to test it head-to-head against BWA. [According to Heng Li](http://lh3lh3.users.sourceforge.net/download/mem-poster.pdf), end-to-end alignment was developed for and worked well for truly short reads (35bp). With increasing read length, structural variants and large indels can interfere with the end-to-end alignment process. BWA-MEM automatically chooses between end-to-end and local alignments.
 
 #### BT2 vs BWA_MEM Test: Methods & Results
-I aligned OM012 lanes 1 and 2 using either BT2 or BWA_MEM (default settings for both), followed by merging, sorting, deduping, realignment, and SNP-calling. Interestingly, the BT2 VCF has ~50K SNP entries, while the BWA_MEM VCF has ~56K entries (this is just on chr01-14).
+I aligned OM012 lanes 1 and 2 using either BT2 or BWA_MEM (default settings for both), followed by merging, sorting, deduping, realignment, and SNP-calling, all using Picard/GATK. Interestingly, the BT2 VCF has ~50K SNP entries, while the BWA_MEM VCF has ~56K entries (this is just on chr01-14). Upon comparing the two VCF files <vcftools --vcf bwa_vs_bt2/OM012-BiooBarcode1_CGATGT-bt2.vcf --diff bwa_vs_bt2/OM012-BiooBarcode1_CGATGT-bwa.vcf --out bwa_vs_bt2/compare.txt>, VCFtools found that 43321 SNPs are common to both methods, 7014 SNPs are unique to the BT2 alignment, and 12803 SNPs are unique to the BWA_MEM alignment. 
 
 Finally, I compared the following BAM files:
 * BT2 pre-realignment (post-lane-merge)
@@ -15,6 +15,10 @@ Finally, I compared the following BAM files:
 
 Here are some examples of what we found:
 
-#### Case 1: Chr1:405304
-#### Case 3: Chr1:~400200
-#### Case 2: Chr1:~398320
+##### Case 1: Chr1:405304
+##### Case 3: Chr1:~400200
+##### Case 2: Chr1:~398320
+
+#### BT2 vs BWA_MEM Test: Discussion
+While at first glance it seems that BWA_MEM must be less conservative than BT2 (on the basis of # of SNPs in the VCF), this may not be the case. It seems that BWA_MEM is consistently calls  
+
