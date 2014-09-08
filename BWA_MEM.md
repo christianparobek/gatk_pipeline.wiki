@@ -17,8 +17,9 @@ Here are three examples of SNPs unique to BT2: [chr01:124657-70](https://drive.g
 
 Of the SNPs unique to BWA, many fall in the sub-telomeric regions ([chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcSDU2cWdqN1hMWWs&authuser=0)). This one, for example, turns out to be a hypothetical protein. Many BWA-unique variants also fall in the chromosome body. The first two we looked at turned out to be intrachromsomal vir genes ([chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0) and [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0)). Because of the local alignment, BWA seems to align deeper through complex paralogous genes like the virs, creating the opportunity for these BWA-unique variants.
 
-Next, I masked the most complex gene families: msp3, pvfam-c, vir, SERA, msp7, pvstp. I searched PlasmoDB using the following approaches:
-1. Search for "merozoite and "
+Next, I masked the most complex gene families: _msp3_, _pvfam-c_, _vir_, SERA, _msp7_, _pvstp_. I searched PlasmoDB using the following approaches:  
+1. Search for "merozoite" and basket all _msp3_- and _msp7_-related hits.  
+* Something else
 
 #### BT2 vs BWA_MEM Test: Discussion
 While at first glance it seems that BWA_MEM must be less conservative than BT2 (on the basis of # of SNPs in the VCF), this may not be the case. It seems that BWA_MEM is consistently calls  
