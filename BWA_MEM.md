@@ -5,5 +5,6 @@ Even though BWA_MEM didn't solve our MQ=0 problem, we decided to test it head-to
 * BT2 post-realignment
 * BWA pre-realignment (post-lane-merge)
 * BWA post-realignment
+
 Here are some examples of what we found:
 
