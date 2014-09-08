@@ -13,9 +13,9 @@ I aligned OM012 lanes 1 and 2 using either BT2 or BWA_MEM (default settings for 
 
 Visually scanning across the genomes, BT2 consistently seems to miss deletions in the sample (relative to Sal1) that BWA_MEM detects. However, surprisingly, the BT2 VCF has ~50K SNP entries, while the BWA_MEM VCF has ~56K entries (this is just on chr01-14). Upon comparing the two VCF files `vcftools --vcf bt2.vcf --diff bwa_mem.vcf --out compare.txt`, VCFtools found that 43321 SNPs are common to both methods, 7014 SNPs are unique to the BT2 alignment, and 12803 SNPs are unique to the BWA_MEM alignment.
 
-I looked at examples where SNPs were called in BT2 and not BWA, and vice-versa. Here are three examples of SNPs that were called by BT2 but not BWA: [chr01:124657-70](https://drive.google.com/open?id=0B6__anJuU-rcQktfVUtGbjhLeDQ&authuser=0), [chr01:219061](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0), [chr01:400200](https://drive.google.com/file/d/0B6__anJuU-rcZ2ktbHFEem9OTW8/edit?usp=sharing). In many of these and other cases, SNPs crop up around the indel site in the BT2 alignments (even in the realigned BT2 file) but not in the BWA alignments. This seems to be because BWA_MEM does a better job of dealing with the indel (even prior to indel realignment) than BT2.
+Here are three examples of SNPs unique to BT2: [chr01:124657-70](https://drive.google.com/open?id=0B6__anJuU-rcQktfVUtGbjhLeDQ&authuser=0), [chr01:219061](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0), [chr01:400200](https://drive.google.com/file/d/0B6__anJuU-rcZ2ktbHFEem9OTW8/edit?usp=sharing). In many of these and other cases, SNPs crop up around the indel site in the BT2 alignments (even in the realigned BT2 file) but not in the BWA alignments. This seems to be because BWA_MEM does a better job of dealing with the indel (even prior to indel realignment) than BT2.
 
-Interestingly, 
+Here are three examples of SNPs unique to BWA: [chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0), [chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0), [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0)
 
 Among the SNPs that are unique to BT2, 
 
