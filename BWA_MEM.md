@@ -15,7 +15,7 @@ Visually scanning across the genomes, BT2 consistently seems to miss deletions i
 
 Here are three examples of SNPs unique to BT2: [chr01:124657-70](https://drive.google.com/open?id=0B6__anJuU-rcQktfVUtGbjhLeDQ&authuser=0), [chr01:219061](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0), [chr01:400200](https://drive.google.com/file/d/0B6__anJuU-rcZ2ktbHFEem9OTW8/edit?usp=sharing). In many of these and other cases, SNPs crop up around the indel site in the BT2 alignments (even in the realigned BT2 file) but not in the BWA alignments. This seems to be because BWA_MEM does a better job of dealing with the indel (even prior to indel realignment) than BT2.
 
-Here are three examples of SNPs unique to BWA: [chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0), [chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0), [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0)
+Here are three examples of SNPs unique to BWA: [chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcSDU2cWdqN1hMWWs&authuser=0), [chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0), [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0)
 
 Among the SNPs that are unique to BT2, 
 
