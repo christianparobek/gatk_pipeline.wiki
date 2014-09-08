@@ -8,5 +8,5 @@ Even though BWA_MEM didn't solve our MQ=0 problem, we decided to test it head-to
 
 Here are some examples of what we found:
 
-### Case 1: Chr1:405304
+##### Case 1: Chr1:405304
 
