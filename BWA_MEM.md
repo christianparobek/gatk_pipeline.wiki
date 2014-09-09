@@ -17,7 +17,7 @@ Here are three examples of SNPs unique to BT2: [chr01:124657-70](https://drive.g
 
 Of the SNPs unique to BWA, many fall in the sub-telomeric regions ([chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcSDU2cWdqN1hMWWs&authuser=0)). This one, for example, turns out to be a hypothetical protein. Many BWA-unique variants also fall in the chromosome body. The first two we looked at turned out to be intrachromsomal vir genes ([chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0) and [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0)). Because of the local alignment, BWA seems to align deeper through complex paralogous genes like the virs, creating the opportunity for these BWA-unique variants.
 
-After filtering 6 highly variable gene families from my VCF SNP file ([methods here](https://github.com/parasitehunter/gatk_pipeline/wiki/virFiltering)), there were 38849 SNPs common to both the BT2 and the BWA_MEM approach, with 6731 additional variants unique to BT2 and 6439 additional variants unique to BWA.
+After filtering 6 highly variable gene families from my VCF SNP file ([methods here](https://github.com/parasitehunter/gatk_pipeline/wiki/virFiltering)), there were 38849 SNPs common to both approaches, with 6731 additional variants unique to BT2 and 6439 additional variants unique to BWA.
 
 
 
