@@ -25,7 +25,7 @@ Next, I masked the most complex gene families: _msp3_, _pvfam-c_, _vir_, SERA, _
 * Search "fam-c" and basket all "fam-c" hits (n=7)
 * I cannot figure out what DN meant by "PvSTP" in his paper. However, perhaps it stands for "serine/threonine phosphatase". Search for "serine/threonine" and basket everything with "serine/threonine phosphatase" (n=6). There are actually many more "serine/threonine kinases", but I'm sticking with phosphatases for now.
 
- 
+
 
 #### BT2 vs BWA_MEM Test: Discussion
 While at first glance it seems that BWA_MEM must be less conservative than BT2 (on the basis of # of SNPs in the VCF), this may not be the case. It seems that BWA_MEM is consistently calls  
