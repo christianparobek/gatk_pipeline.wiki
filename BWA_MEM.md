@@ -25,6 +25,8 @@ Next, I masked the most complex gene families: _msp3_, _pvfam-c_, _vir_, SERA, _
 * Search "fam-c" and basket all "fam-c" hits (n=7)
 * I cannot figure out what DN meant by "PvSTP" in his paper. However, perhaps it stands for "serine/threonine phosphatase". Search for "serine/threonine" and basket everything with "serine/threonine phosphatase" (n=6). There are actually many more "serine/threonine kinases", but I'm sticking with phosphatases for now.
 
+Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=156), 
+
 
 
 #### BT2 vs BWA_MEM Test: Discussion
