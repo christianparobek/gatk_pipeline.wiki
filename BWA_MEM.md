@@ -17,15 +17,9 @@ Here are three examples of SNPs unique to BT2: [chr01:124657-70](https://drive.g
 
 Of the SNPs unique to BWA, many fall in the sub-telomeric regions ([chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcSDU2cWdqN1hMWWs&authuser=0)). This one, for example, turns out to be a hypothetical protein. Many BWA-unique variants also fall in the chromosome body. The first two we looked at turned out to be intrachromsomal vir genes ([chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0) and [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rceEJnSld4WEdfZ00&authuser=0)). Because of the local alignment, BWA seems to align deeper through complex paralogous genes like the virs, creating the opportunity for these BWA-unique variants.
 
-Next, I masked the most complex gene families: _msp3_, _pvfam-c_, _vir_, SERA, _msp7_, _pvstp_. I searched PlasmoDB on 2014-09-08 using the following approaches:
+After filtering 6 highly variable gene families from my VCF SNP file ([methods here](https://github.com/parasitehunter/gatk_pipeline/wiki/virFiltering)), there were 38849 SNPs common to both the BT2 and the BWA_MEM approach, with 6731 additional variants unique to BT2 and 6439 additional variants unique to BWA.
 
-1. Search for "merozoite" and basket all _msp3_- and _msp7_-related hits (n=22).
-* Search "SERA" and "serine-repeat" and basket all "serine-repeat" hits(n=13)
-* Search "vir" and "variable surface" and basket all "vir", "vir-like", and "vir-related" hits(n=398)
-* Search "fam-c" and basket all "fam-c" hits (n=7)
-* I cannot figure out what DN meant by "PvSTP" in his paper. However, perhaps it stands for "serine/threonine phosphatase". Search for "serine/threonine" and basket everything with "serine/threonine phosphatase" (n=6). There are actually many more "serine/threonine kinases", but I'm sticking with phosphatases for now.
 
-Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=254), and filtered my VCF against these intervals with GATK's `SelectVariants -XL interval.list`, leaving ~10.8K SNPs for BWA_MEM and 
 
 
 
