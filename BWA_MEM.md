@@ -25,10 +25,10 @@ Next, I masked the most complex gene families: _msp3_, _pvfam-c_, _vir_, SERA, _
 * Search "fam-c" and basket all "fam-c" hits (n=7)
 * I cannot figure out what DN meant by "PvSTP" in his paper. However, perhaps it stands for "serine/threonine phosphatase". Search for "serine/threonine" and basket everything with "serine/threonine phosphatase" (n=6). There are actually many more "serine/threonine kinases", but I'm sticking with phosphatases for now.
 
-Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=156), 
+Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=254), and filtered my VCF against these intervals with GATK's `SelectVariants -XL interval.list`, leaving ~10.8K SNPs for BWA_MEM and 
 
 
 
 #### BT2 vs BWA_MEM Test: Discussion
-While at first glance it seems that BWA_MEM must be less conservative than BT2 (on the basis of # of SNPs in the VCF), this may not be the case. It seems that BWA_MEM is consistently calls  
+While at first glance it seems that BWA_MEM must be less conservative than BT2 (on the basis of # of SNPs in the VCF), this may not be the case. It seems that BWA_MEM is calls indels more frequently, and as a result calls fewer SNPs. A summary example comparison between BT2 and BWA_MEM is found at [chr4:475000-476000](https://drive.google.com/open?id=0B6__anJuU-rcV0N1LWp4R3NXTE0&authuser=0).
 
