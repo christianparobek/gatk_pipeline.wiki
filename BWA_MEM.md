@@ -21,7 +21,7 @@ Next, I masked the most complex gene families: _msp3_, _pvfam-c_, _vir_, SERA, _
 
 1. Search for "merozoite" and basket all _msp3_- and _msp7_-related hits (n=22).
 * Search "SERA" and "serine-repeat" and basket all "serine-repeat" hits(n=13)
-* Search "vir" and basket all "vir", "vir-like", and "vir-related" hits(n=288)
+* Search "vir" and "variable surface" and basket all "vir", "vir-like", and "vir-related" hits(n=398)
 * Search "fam-c" and basket all "fam-c" hits (n=7)
 * I cannot figure out what DN meant by "PvSTP" in his paper. However, perhaps it stands for "serine/threonine phosphatase". Search for "serine/threonine" and basket everything with "serine/threonine phosphatase" (n=6). There are actually many more "serine/threonine kinases", but I'm sticking with phosphatases for now.
 
