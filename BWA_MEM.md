@@ -17,12 +17,11 @@ Here are a couple examples of SNPs unique to BT2: [chr01:124657-70](https://driv
 
 Of the SNPs unique to BWA, many fall in the sub-telomeric regions (for example [chr01:2425](https://drive.google.com/open?id=0B6__anJuU-rcSDU2cWdqN1hMWWs&authuser=0)). This example turns out to be a hypothetical protein. As you can see, it's polymorphic in both BT2 and BWA_MEM tracks, but for some reason the variant is called only in BWA_MEM. Many BWA-unique variants also fall in the chromosome body. The first two we looked at turned out to be intrachromsomal _vir_ genes ([chr02:71197](https://drive.google.com/open?id=0B6__anJuU-rcTExKTEgtRExlMzQ&authuser=0) and [chr03:918000](https://drive.google.com/open?id=0B6__anJuU-rcOUgxNHdfLUxjRWc&authuser=0)). Because of BWA_MEM's ability to align locally, BWA seems to align deeper through complex paralogous genes like the _virs_, creating the opportunity for these BWA-unique variants.
 
-After filtering 6 highly variable gene families from my VCF SNP file ([methods here](https://github.com/parasitehunter/gatk_pipeline/wiki/virFiltering)), there were 38849 SNPs common to both approaches, with 6731 additional variants unique to BT2 and 6439 additional variants unique to BWA.
-
-
-
-
+After filtering 6 highly variable gene families from my VCF SNP file ([methods here](https://github.com/parasitehunter/gatk_pipeline/wiki/virFiltering)), there were 38849 SNPs common to both BT2 and BWA_MEM, with 6731 additional variants unique to BT2 and 6439 additional variants unique to BWA.
 
 #### BT2 vs BWA_MEM Test: Discussion
-While at first glance it seems that BWA_MEM must be less conservative than BT2 (on the basis of # of SNPs in the VCF), this may not be the case. It seems that BWA_MEM is calls indels more frequently, and as a result calls fewer SNPs. A summary example comparison between BT2 and BWA_MEM is found at [chr4:475000-476000](https://drive.google.com/open?id=0B6__anJuU-rcV0N1LWp4R3NXTE0&authuser=0).
+While at first glance it seems that BWA_MEM must be more liberal with SNP calling than BT2 (on the basis of # of SNPs in the original VCF), this is likely not the case. BWA_MEM is calls indels more sensitively (due to its local alignment mode), and as a result calls fewer SNPs around indels (see final [example](https://drive.google.com/open?id=0B6__anJuU-rcV0N1LWp4R3NXTE0&authuser=0). However, local alignment also allows BWA_MEM to pile up reads over highly complex gene families, like the _virs_, creating more opportunity for spurious (?) SNP calling.
+
+#### Moving Forward
+From these results, I would propose using BWA_MEM over BT2 as the aligner before the GATK pipeline. One thing to consider is whether we would want to only consider the intersection of variants called by both methods. Another resource for filtering SNPs would be to adapt methods from [Manske's Nature Genetics paper](http://www.nature.com/nature/journal/v487/n7407/extref/nature11174-s1.pdf).
 
