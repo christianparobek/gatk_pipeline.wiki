@@ -8,4 +8,4 @@ To filter these genes (and their associated intervals) from our VCF files, I sea
 * Search "fam-c" and basket all "fam-c" hits (n=7)
 * I cannot figure out what DN meant by "PvSTP" in his paper. However, perhaps it stands for "serine/threonine phosphatase". Search for "serine/threonine" and basket everything with "serine/threonine phosphatase" (n=6). There are actually many more "serine/threonine kinases", but I'm sticking with phosphatases for now.
 
-Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=254), and filtered my VCF against these intervals with GATK's `[SelectVariants](https://github.com/parasitehunter/gatk_pipeline/wiki/SelectVariants) -XL interval.list`, leaving ~10.8K SNPs for BWA_MEM and 
+Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=254), and filtered my VCF against these intervals with GATK's [`SelectVariants -XL interval.list`](https://github.com/parasitehunter/gatk_pipeline/wiki/SelectVariants), leaving ~10.8K SNPs for BWA_MEM and 
