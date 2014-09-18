@@ -1,1 +1,1 @@
-It is important to filter tandem repeats. I used a local instance of [TandemRepeatFinder](http://tandem.bu.edu/trf/trf.html), v4.07b. 
+It is important to filter tandem repeats. I used a local instance of [TandemRepeatFinder](http://tandem.bu.edu/trf/trf.html), v4.07b. Turns out this is the same program Derrick used to identify tandem repeats in his _P. falciparum_ genomes.
