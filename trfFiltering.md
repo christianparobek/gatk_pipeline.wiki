@@ -6,7 +6,7 @@ Derrick used simialar parameters for his genomes: `2 7 7 80 10 50 200`.
 
 The output of this must be converted to GATK's ".intervals" format (chr:start-stop). I cooked up a converter using `bash`'s regex matching:
 
-> `while read line`
+> `while read line`  
 > `do`
 > 	`if [[ $line =~ @([^ ]+) ]] #match all characters after @ except for space`
 	then
