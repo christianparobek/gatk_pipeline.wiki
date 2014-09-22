@@ -8,13 +8,13 @@ The output of this must be converted to GATK's ".intervals" format (chr:start-st
 
 
     while read line
-    `do`  
-     	`if [[ $line =~ @([^ ]+) ]] #match all non-space char after @`  
-    	`then`  
-    		`chromosome="${BASH_REMATCH[1]}:" # add a colon on the end of the chromosome name`  
-    	`elif [[ $line =~ ([0-9]+ [0-9]+) ]]`  
-    	`then`  
-    		`string=$chromosome${BASH_REMATCH[1]}`  
-    		`echo "${string// /-}" >> ngsOutput.txt`  
-    	`fi`  
-     `done < ngs.txt`
+    do
+     	if [[ $line =~ @([^ ]+) ]] #match all non-space char after @
+    	then
+    		chromosome="${BASH_REMATCH[1]}:" # add a colon on the end of the chromosome name
+    	elif [[ $line =~ ([0-9]+ [0-9]+) ]]
+    	then`  
+    		string=$chromosome${BASH_REMATCH[1]}
+    		echo "${string// /-}" >> ngsOutput.txt
+    	fi
+     done < ngs.txt
