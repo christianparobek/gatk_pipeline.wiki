@@ -6,16 +6,15 @@ Derrick used simialar parameters for his genomes: `2 7 7 80 10 50 200`.
 
 The output of this must be converted to GATK's ".intervals" format (chr:start-stop). I cooked up a converter using `bash`'s regex matching:
 
+
 > `while read line`  
 > `do`
-> 	`if [[ $line =~ @([^ ]+) ]] #match all characters after @ except for space`  
->	`then`  
->		`chromosome="${BASH_REMATCH[1]}:" # add a colon on the end of the chromosome name
-#		echo $chromosome`  
-#	elif [[ $line =~ ((.+) (.+)) ]]
-	elif [[ $line =~ ([0-9]+ [0-9]+) ]]
-	then
-		string=$chromosome${BASH_REMATCH[1]}
-		echo "${string// /-}" >> ngsOutput.txt
-	fi
-done < ngs.txt`
+> 	`if [[ $line =~ @([^ ]+) ]] #match all characters after @ except for space`
+>	`then`
+>		`chromosome="${BASH_REMATCH[1]}:" # add a colon on the end of the chromosome name`
+>	`elif [[ $line =~ ([0-9]+ [0-9]+) ]]`
+>	`then`
+>		`string=$chromosome${BASH_REMATCH[1]}`
+>		`echo "${string// /-}" >> ngsOutput.txt`
+>	`fi`
+> `done < ngs.txt`
