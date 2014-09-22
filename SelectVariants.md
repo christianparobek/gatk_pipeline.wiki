@@ -3,6 +3,6 @@ Once we have our VCF file we need to mask troublesome regions - hypervariable/hi
 `java -jar GenomeAnalysisTK.jar -T SelectVariants -R ref.fasta -XL trfExclude.intervals -XL neafseyExclude.intervals --variant sample.vcf -o sample.filtered.vcf`
 
 ### Region Masking 
-See these links for more information about how I performed [hypervariable gene filtering](https://github.com/parasitehunter/gatk_pipeline/wiki/virFiltering) and [tandem repeat filtering](https://github.com/parasitehunter/gatk_pipeline/wiki/trfFiltering).
+See these links for more information about how I performed [hypervariable gene masking](https://github.com/parasitehunter/gatk_pipeline/wiki/virMasking) and [tandem repeat masking](https://github.com/parasitehunter/gatk_pipeline/wiki/trfMasking).
 
 ### Quality Filtering 
