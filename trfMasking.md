@@ -15,6 +15,6 @@ The output of this must be converted to GATK's ".intervals" format (chr:start-st
     	elif [[ $line =~ ([0-9]+ [0-9]+) ]]
     	then`  
     		string=$chromosome${BASH_REMATCH[1]}
-    		echo "${string// /-}" >> trf.intervals
+    		echo "${string// /-}" >> trfExclude.intervals
     	fi
      done < trf.txt
