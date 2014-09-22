@@ -2,7 +2,7 @@ It is important to filter tandem repeats. I used a local instance of [TandemRepe
 
     trf407b.linux64 ref.fasta 2 7 7 80 10 50 500 -h -ngs > trf.txt
 
-Derrick used simialar parameters for his genomes: `2 7 7 80 10 50 200`.
+Derrick used similar parameters for his genomes: `2 7 7 80 10 50 200`.
 
 The output of this must be converted to GATK's ".intervals" format (chr:start-stop). I cooked up a converter using `bash`'s regex matching:
 
