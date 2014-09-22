@@ -8,7 +8,7 @@ The output of this must be converted to GATK's ".intervals" format (chr:start-st
 
 
 > `while read line`  
-> `do`
+> `do`  
 > 	`if [[ $line =~ @([^ ]+) ]] #match all non-space char after @`  
 >	`then`  
 >		`chromosome="${BASH_REMATCH[1]}:" # add a colon on the end of the chromosome name`  
