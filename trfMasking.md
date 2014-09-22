@@ -1,6 +1,6 @@
 It is important to filter tandem repeats. I used a local instance of [TandemRepeatFinder](http://tandem.bu.edu/trf/trf.html), v4.07b. Turns out this is the same program Derrick used to identify tandem repeats in his _P. falciparum_ genomes. I used the following command-line, run locally on my lab workstation:
 
-    `trf407b.linux64 PlasmoDB-10.0_PvivaxSal1_Genome.fasta 2 7 7 80 10 50 500 -h -ngs > trfFiltering.txt`
+    trf407b.linux64 ref.fasta 2 7 7 80 10 50 500 -h -ngs > trf.txt
 
 Derrick used simialar parameters for his genomes: `2 7 7 80 10 50 200`.
 
@@ -15,6 +15,6 @@ The output of this must be converted to GATK's ".intervals" format (chr:start-st
     	elif [[ $line =~ ([0-9]+ [0-9]+) ]]
     	then`  
     		string=$chromosome${BASH_REMATCH[1]}
-    		echo "${string// /-}" >> ngsOutput.txt
+    		echo "${string// /-}" >> trf.intervals
     	fi
-     done < ngs.txt
+     done < trf.txt
