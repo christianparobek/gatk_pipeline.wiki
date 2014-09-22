@@ -13,3 +13,4 @@ See these links for more information about how I performed [hypervariable gene m
 
 ### Quality Filtering 
 In their [2012 analysis](http://www.nature.com/nature/journal/v487/n7407/full/nature11174.html) of 227 _P. falciparum_ isolates from around the world, Manske et al. used some well-thought-through filtering criteria for keeping or throwing SNPs, which are described in their [supplement](http://www.nature.com/nature/journal/v487/n7407/extref/nature11174-s1.pdf).
+1. Something
