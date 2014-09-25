@@ -4,9 +4,10 @@ It is important to filter tandem repeats. I used a local instance of [TandemRepe
 
 Derrick used similar parameters for his genomes: `2 7 7 80 10 50 200`.
 
-The output of this must be converted to GATK's ".intervals" format (chr:start-stop). I cooked up a converter using `bash`'s regex matching:
+The output of this can be converted to different formats. 
+The following script converts to GATK's ".intervals" format (chr:start-stop), using `bash`'s regex matching:
 
-
+    # Comment
     while read line
     do
      	if [[ $line =~ @([^ ]+) ]] #match all non-space char after @
