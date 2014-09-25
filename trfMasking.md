@@ -11,7 +11,8 @@ The following `trf2gatk.sh` converts to GATK's ".intervals" format (chr:start-st
     # Started September 18 2014
     # Script to convert Tandem Repeat Finder output format
     # to GATK's ".intervals" format to use with SelectVariants
-    
+    # Must specify and input and output filename at the commandline    
+
     while read line
     do
      	if [[ $line =~ @([^ ]+) ]] #match all non-space char after @
@@ -20,9 +21,9 @@ The following `trf2gatk.sh` converts to GATK's ".intervals" format (chr:start-st
     	elif [[ $line =~ ([0-9]+ [0-9]+) ]]
     	then`  
     		string=$chromosome${BASH_REMATCH[1]}
-    		echo "${string// /-}" >> trfExclude.intervals
+    		echo "${string// /-}" >> $2
     	fi
-     done < trf.txt
+     done < $1
 
 The following `trf2bed.sh` converts to BED format (chr\tstart\tstop), using `bash`'s regex matching:
 
