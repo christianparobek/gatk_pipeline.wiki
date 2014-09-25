@@ -27,7 +27,7 @@ The following `trf2gatk.sh` converts to GATK's ".intervals" format (chr:start-st
 The following `trf2bed.sh` converts to BED format (chr\tstart\tstop), using `bash`'s regex matching:
 
     # Christian Parobek
-    # Started September 18 2014
+    # Modified September 25 2014
     # Script to convert Tandem Repeat Finder output format
     # to BED format
     # Must specify and input and output filename at the commandline
