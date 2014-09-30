@@ -8,9 +8,9 @@ Here is the code I'm currently using (September 2014). Notice that, similar to o
         -T DepthOfCoverage \
         -R PlasmoDB-10.0_PvivaxSal1_Genome.fasta \
         -I bamnames.list \
-        -o coverage/allSamples.cov \
-        -geneList allGenes.refseq \
-        -L allGenes.intervals \
+        -o coverage/allGenes.cov \
+        -geneList coverage/PvSal1_v10.0_genes.refseq \
+        -L coverage/PvSal1_v10.0_genes.refseq \
         -omitBaseOutput \
         --minMappingQuality 20 \
         --minBaseQuality 20
