@@ -10,7 +10,7 @@ Here is the code I'm currently using (September 2014). Notice that, similar to o
         -I bamnames.list \
         -o coverage/allGenes.cov \
         -geneList coverage/PvSal1_v10.0_genes.refseq \
-        -L coverage/PvSal1_v10.0_genes.refseq \
+        -L coverage/PvSal1_v10.0_genes.intervals \
         -omitBaseOutput \
         --minMappingQuality 20 \
         --minBaseQuality 20
