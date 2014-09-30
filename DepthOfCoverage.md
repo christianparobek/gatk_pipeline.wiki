@@ -11,7 +11,7 @@ Here is the code I'm currently using (September 2014). Notice that, similar to o
         -o coverage/allSamples.cov \
         -geneList allGenes.refseq \
         -L allGenes.intervals \
-        -omitBaseOutput \     # removes big by-sample-by-base output file
+        -omitBaseOutput \
         --minMappingQuality 20 \
         --minBaseQuality 20
 
