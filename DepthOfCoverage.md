@@ -9,9 +9,9 @@ Here is the code I'm currently using (September 2014). Notice that, similar to o
         -o coverage/allSamples.cov \
         -geneList allGenes.refseq \
         -L allGenes.intervals \
-        -omitBaseOutput \        # gets rid of the very big by-sample-by-base output file
-	--minMappingQuality 20 \
-	--minBaseQuality 20
+        -omitBaseOutput \     # removes big by-sample-by-base output file
+        --minMappingQuality 20 \
+        --minBaseQuality 20
 
 Analysis Approach:  
 
