@@ -10,5 +10,6 @@ I am going to keep descriptive details of my Bowtie2 + GATK alignment and varian
 * [GATK IndelRealigner](https://github.com/parasitehunter/gatk_pipeline/wiki/IndelRealigner)
 * [GATK UnifiedGenotyper](https://github.com/parasitehunter/gatk_pipeline/wiki/UnifiedGenotyper)
 * [GATK SelectVariants](https://github.com/parasitehunter/gatk_pipeline/wiki/SelectVariants)
+* [GATK DepthOfCoverage](https://github.com/parasitehunter/gatk_pipeline/wiki/DepthOfCoverage)
 
 Also, in developing this pipeline there are multiple steps that we consider, but that don't make the final cut for inclusion. A link to those pages can be found [here](https://github.com/parasitehunter/gatk_pipeline/wiki/Archives).
