@@ -2,15 +2,18 @@ It took me a while to figure out how DepthOfCoverage works. The problem was with
 
 Here is the code I'm currently using (September 2014). Notice that, similar to other GATK walkers, we can specify a list of BAM's as the input file(s):
 
-    java -jar GenomeAnalysisTK.jar 
-        -T DepthOfCoverage 
-        -R PlasmoDB-10.0_PvivaxSal1_Genome.fasta 
-        -I bamnames.list 
-        -o coverage/allSamples.cov 
-        -geneList allGenes.refseq 
-        -L allGenes.intervals 
+    java -jar GenomeAnalysisTK.jar \
+        -T DepthOfCoverage \
+        -R PlasmoDB-10.0_PvivaxSal1_Genome.fasta \
+        -I bamnames.list \
+        -o coverage/allSamples.cov \
+        -geneList allGenes.refseq \
+        -L allGenes.intervals \
+        -omitBaseOutput \        # gets rid of the very big by-sample-by-base output file
+	--minMappingQuality 20 \
+	--minBaseQuality 20
 
-What I plan to do:  
+Analysis Approach:  
 
 1. Run `DepthOfCoverage` on all 60 Oddar Meanchey samples to identify which _samples_ should be excluded. Use the "*.cov.sample_summary", which is a per-sample summary of the intervals indicated by `-geneList` and `-L`. I can also use this file to create a graph of coverage by quartile, median, and mean.  
-2. Rerun `DepthOfCoverage` on just the samples that pass step one (above). I expect this will be 50+ samples. 
+2. Rerun `DepthOfCoverage` on just the samples that pass step one (above). I expect this will be 50+ samples. Alternatively, just exclude those sample entries from my gene-by-gene analysis of the "OM012.cov.sample_gene_summary" file. Somehow need to figure out how to go through this file sample-by-sample and determine if there are any genes which have systematically too little coverage. Remove these genes from future analysis.
