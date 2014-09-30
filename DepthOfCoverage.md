@@ -1,6 +1,6 @@
 It took me a while to figure out how DepthOfCoverage works. The problem was with figuring out what filetypes ought to be supplied with the `-geneList` and `-L` files. With the help of the friendly folks of the GATK forums, it turns out that `-geneList` should be in the RefSeq format, while `-L` should be in GATK's interval format (chr:start-stop). The tricky part is that the line-item entries in the `-L` file should fall _inside_ the entries in the `-geneList` file. This is in contrast to `-L`'s usual behavior, when I use it to specify entire chromosomes.
 
-Here is the code I'm currently using (September 2014):
+Here is the code I'm currently using (September 2014). Notice that, similar to other GATK walkers, we can specify a list of BAM's as the input file(s):
 
     java -jar GenomeAnalysisTK.jar 
         -T DepthOfCoverage 
@@ -10,4 +10,7 @@ Here is the code I'm currently using (September 2014):
         -geneList allGenes.refseq 
         -L allGenes.intervals 
 
-Notice that, similar to other GATK walkers, we can specify a list of BAM's as the input file(s).
+What I plan to do:  
+
+1. Run `DepthOfCoverage` on all 60 Oddar Meanchey samples to identify which _samples_ should be excluded. Use the "*.cov.sample_summary", which is a per-sample summary of the intervals indicated by `-geneList` and `-L`. I can also use this file to create a graph of coverage by quartile, median, and mean.  
+2. Rerun `DepthOfCoverage` on just the samples that pass step one (above). I expect this will be 50+ samples. 
