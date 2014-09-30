@@ -4,7 +4,7 @@
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "gene" | awk 'BEGIN { OFS = "\t" } {print "NA", substr($9,4,10), $1, $7, $4, $5, $4, $5, "1", $4",", $5",", "0", substr($9,4,10), "unk", "unk", "1,"}' > PvSal1_v10.0_genes.refseq
 
 ##### Make gene-by-gene Intervals file
-    cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "gene" | awk 'BEGIN { OFS = "\t" } {print $1 ":" $4 "-" $5}' | sort -V > PvSal1_v10.0_genes.intervals
+    cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "gene" | awk 'BEGIN { OFS = "\t" } {print $1 ":" $4 "-" $5}' > PvSal1_v10.0_genes.intervals
 
 ##### Make exon-by-exon RefSeq file
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "exon" | awk 'BEGIN { OFS = "\t" } {print "NA", substr($9,4,10), $1, $7, $4, $5, $4, $5, "1", $4",", $5",", "0", substr($9,4,10), "unk", "unk", "1,"}' > PvSal1_v10.0_exons.refseq
