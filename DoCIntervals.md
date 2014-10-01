@@ -6,16 +6,14 @@ First, make sure the input `GFF` file is sorted by chromosome and base. To do th
 
 Next, I sorted by chromosome and base, according to the order of the PvSal1 reference genome. I just did this using a custom sort function in `Excel`.
 
-##### Make gene-by-gene RefSeq file
+    ##Make gene-by-gene RefSeq file
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "gene" | awk 'BEGIN { OFS = "\t" } {print "NA", substr($9,4,10), $1, $7, $4, $5, $4, $5, "1", $4",", $5",", "0", substr($9,4,10), "unk", "unk", "1,"}' > PvSal1_v10.0_genes.refseq
 
-##### Make gene-by-gene Intervals file
+    ##Make gene-by-gene Intervals file
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "gene" | awk 'BEGIN { OFS = "\t" } {print $1 ":" $4 "-" $5}' > PvSal1_v10.0_genes.intervals
 
-##### Make exon-by-exon RefSeq file
-    cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "exon" | awk 'BEGIN { OFS = "\t" } {print "NA", substr($9,4,10), $1, $7, $4, $5, $4, $5, "1", $4",", $5",", "0", substr($9,4,10), "unk", "unk", "1,"}' > PvSal1_v10.0_exons.refseq
+    ##Make exon-by-exon RefSeq file
+    cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "exon" | awk 'BEGIN { OFS = "\t" } {print "NA", substr($9,4,17), $1, $7, $4, $5, $4, $5, "1", $4",", $5",", "0", substr($9,4,17), "unk", "unk", "1,"}' > PvSal1_v10.0_exons.refseq
 
-##### Make exon-by-exon Intervals file
+    ##Make exon-by-exon Intervals file
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "exon" | awk 'BEGIN { OFS = "\t" } {print $1 ":" $4 "-" $5}' > PvSal1_v10.0_exons.intervals
-
-These files now need to be sorted by start position.
