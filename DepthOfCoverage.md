@@ -17,5 +17,5 @@ Here is the code I'm currently using (September 2014). Notice that, similar to o
 
 Analysis Approach:  
 
-1. Run `DepthOfCoverage` on all 60 Oddar Meanchey samples to identify which _samples_ should be excluded. Use the "*.cov.sample_summary", which is a per-sample summary of the intervals indicated by `-geneList` and `-L`. I can also use this file to create a graph of coverage by quartile, median, and mean.  
-2. Rerun `DepthOfCoverage` on just the samples that pass step one (above). I expect this will be 50+ samples. Alternatively, just exclude those sample entries from my gene-by-gene analysis of the "OM012.cov.sample_gene_summary" file. Somehow need to figure out how to go through this file sample-by-sample and determine if there are any genes which have systematically too little coverage. Remove these genes from future analysis.
+1. Run `DepthOfCoverage` on all 60 Oddar Meanchey samples to identify which _samples_ should be excluded. Exclusion criteria was median coverage over all coding regions =< 10. Do this in `R`.
+2. Remove those samples and reanalyze on a per-gene basis. Exclude any individual genes with less than 60% gene area covered to at least 15x depth in at least 40 samples. Remove these genes from future analysis. Of the genes we're analyzing, ~30 genes are actually overlapping another gene, and these weren't analyzed by DepthOfCoverage. Sent a question to the forum about that. Also, need to remove paralogous genes, since I haven't done that yet.
