@@ -18,4 +18,4 @@ Next, I sorted by chromosome and base, according to the order of the PvSal1 refe
     ##Make exon-by-exon Intervals file
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "exon" | awk 'BEGIN { OFS = "\t" } {print $1 ":" $4 "-" $5}' > PvSal1_v10.0_exons.intervals
 
-It's important to note that these files have NOT been filtered for the paralogous gene families.
+These files have NOT been filtered for the paralogous gene families but they do include genes only on the nuclear chromosomes.
