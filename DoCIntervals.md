@@ -4,7 +4,7 @@ First, make sure the input `GFF` file is sorted by chromosome and base. To do th
 
     cat PlasmoDB-10.0_PvivaxSal1.gff | grep Pv_Sal1_chr | grep -v ID=Pv_Sal1_chr | grep -v sequence-region > PvSal1_v10.0.gff
 
-Next, I sorted by chromosome and base, according to the order of the PvSal1 reference genome. I just did this using a custom sort function in `Excel`.
+Next, I sorted by chromosome and base, according to the order of the PvSal1 reference genome. I just did this using a custom sort function in `Excel`. Finally, I used the following code to format the GFF file correctly to produce the necessary RefSeq and interval files.
 
     ##Make gene-by-gene RefSeq file
     cat PvSal1_v10.0.gff | grep "Pv_Sal1_chr" | grep "gene" | awk 'BEGIN { OFS = "\t" } {print "NA", substr($9,4,10), $1, $7, $4, $5, $4, $5, "1", $4",", $5",", "0", substr($9,4,10), "unk", "unk", "1,"}' > PvSal1_v10.0_genes.refseq
