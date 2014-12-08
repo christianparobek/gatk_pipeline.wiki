@@ -1,6 +1,6 @@
 **WGS Pipeline with GATK Variant Calling**
 
-I am going to keep descriptive details of my Bowtie2 + GATK alignment and variant-calling pipeline here. This should provide a reproducible and transparent record of what we're doing. Below is an ordered list of the methods deployed in this pipeline:
+I am going to keep descriptive details of my `BWA-MEM` + `GATK` alignment and variant-calling pipeline here. This should provide a reproducible and transparent record of what we're doing. Below is an ordered list of the methods deployed in this pipeline:
 
 1. [FASTQ Splitting by Lane](https://github.com/parasitehunter/gatk_pipeline/wiki/SplittingByLane)
 * [BWA_MEM Alignment](https://github.com/parasitehunter/gatk_pipeline/wiki/BWA_MEM)
