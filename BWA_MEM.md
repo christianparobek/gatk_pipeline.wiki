@@ -25,3 +25,5 @@ While at first glance it seems that BWA_MEM must be more liberal with SNP callin
 #### Moving Forward
 From these results, I would propose using BWA_MEM over BT2 as the aligner before the GATK pipeline. One thing to consider is whether we would want to only consider the intersection of variants called by both methods. Another resource for filtering SNPs would be to adapt methods from [Manske's Nature Genetics paper](http://www.nature.com/nature/journal/v487/n7407/extref/nature11174-s1.pdf).
 
+#### Improving Sensitivity through Hypervariable Regions
+We realized recently (December 2014) that the default `bwa mem` settings don't allow for coverage through the _pvmsp1_ intervening region, which we know should have coverage. It ends up looking like a deletion in our sample relative to the Sal1 reference because coverage just suddenly drops to zero, or nearly zero. To fix this, we are considering increasing the clip penalty for local realignment from the default [5] to something like 15 or more. Eric cooked up a helpful Excel-based calculator to determine how many mismatches will be allowed in what size window with what kind of clipping penalty.
