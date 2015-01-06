@@ -30,7 +30,7 @@ We realized recently (December 2014) that the default `bwa mem` settings don't a
 
 1. Raise the soft-clipping penalty (`-L`) from default [5] to something like 15 or more. Eric cooked up a helpful Excel-based calculator to determine how many mismatches will be allowed in what size window with what kind of clipping penalty.
 2. Increase match bonus (`-A`) from default [1] to 2 or 3. Working with OM312, which is a polyclonal sample based on _pvmsp1_ sequencing, increasing `-A` from 1 to 2 fills in hypervariable regions much better than increasing `-L` from 5 to 45. Increasing `-A` to 3 just looks messy. The best combination for cleanly filling in the _pvmsp1_ hypervariable regions seems to be `-A 2 -L 15`. The fly in the ointment is that this allows short sequences to align that drive big messy-looking coverage spikes.
-3. To overcome the short-sequence permissiveness problem, try increasing the `-T` parameter from default [30] to 45, 60, and 75. This is the minimum score for alignment to occur. With `-A 1 -T 30` a perfectly matching 29-base read won't map, but a >29-base read will. When we specify `-A 2` without adjusting `-T`, the minimum permissible alignment length halves.
+3. To overcome the short-sequence permissiveness problem, try increasing the `-T` parameter from default [30] to 45, 60, and 75. This is the minimum score for alignment to occur. With `-A 1 -T 30` a perfectly matching 29-base read won't map, but a >29-base read will. When we specify `-A 2` without adjusting `-T`, the minimum permissible alignment length halves. After looking at the data, it seems like `-T 60` is cleaner than `-T 45` and `-T 75` offers no improvement. So we'll go with `-T 60`.
 
 Note that when you mess with parameters in `bwa mem` you have to specify all 
 
