@@ -32,8 +32,7 @@ We realized recently (December 2014) that the default `bwa mem` settings don't a
 2. Increase match bonus (`-A`) from default [1] to 2 or 3. Working with OM312, which is a polyclonal sample based on _pvmsp1_ sequencing, increasing `-A` from 1 to 2 fills in hypervariable regions much better than increasing `-L` from 5 to 45. Increasing `-A` to 3 just looks messy. The best combination for cleanly filling in the _pvmsp1_ hypervariable regions seems to be `-A 2 -L 15`. The fly in the ointment is that this allows short sequences to align that drive big messy-looking coverage spikes.
 3. To overcome the short-sequence permissiveness problem, try increasing the `-T` parameter from default [30] to 45, 60, and 75. This is the minimum score for alignment to occur. With `-A 1 -T 30` a perfectly matching 29-base read won't map, but a >29-base read will. When we specify `-A 2` without adjusting `-T`, the minimum permissible alignment length halves. After looking at the data, it seems like `-T 60` is cleaner than `-T 45` and `-T 75` offers no improvement. So we'll go with `-T 60`.
 
-Note that when you mess with parameters in `bwa mem` you have to specify all 
-
+Note that when you mess with parameters in `bwa mem` you have to specify all parameters individually, because apparently they scale with `-A`. That's silly.
 
 #### Can we Detect Multiclonal _pvmsp1_ Hypervariable Regions using Illumina, like we do using Ion Torrent + Nick's Pipeline?
 Before we considered using an increased L value, we weren't able to easily detect multiclonality in regions where we knew there should be relatively equal clones by IT sequencing. Now we need to see whether increasing the clip penalty allows us to see polyclonal infections by Illumina sequencing. Pick a polyclonal sample: OM312 has two clones that are both at ~50% by IT.
