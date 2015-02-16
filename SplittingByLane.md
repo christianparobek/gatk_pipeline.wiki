@@ -1,3 +1,5 @@
+DEPRECIATED: Since we can't use RG information, there's no need to split the fastq files by RG.... it just takes up double the disc space. Instead, I'm making symlinks for all _P. vivax_ and all _P. falciparum_ samples where the symlinks have the format `<samplename>_<rundate>_<direction>.fastq` (eg. `OM012_2014-07-22_R1.fastq`).
+
 Even before alignment, we need to make sure that aligning only one read group at a time. In our case, we pooled 48 barcoded whole-genome library preps into a single library, which the sequencing core ran on two lanes. They "conveniently" combined the output of both lanes into a single .fastq file for the R1 reads and a single .fastq file for the R2 reads. We need a way of splitting these combined .fastq files into lane- and sample-specific .fastqs. I found a `bash` script online, which I adapted, here:
 
     for j in `cat filenames.txt`
