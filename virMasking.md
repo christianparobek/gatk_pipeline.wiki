@@ -15,4 +15,6 @@ We also want to do the same for the 3D7. So exclude VARs, STEVORs, and RIFINs:
 1. Search for "var"
 * Search for "stevor"
 * Search for "rifin"
-* Go through and validate each result by hand, removing any that don't belong to these families. 
+* Go through and validate each result by hand, removing any that don't belong to these families.
+
+For both SAL1 and 3D7, we want to get this list of highly paralogous genes into the GATK `.intervals` format.
