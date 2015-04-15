@@ -21,6 +21,6 @@ We also want to do the same for the 3D7. So exclude VARs, STEVORs, and RIFINs:
 
 For both SAL1 and 3D7, we want to get this list of highly paralogous genes into the GATK `.intervals` format.
 
-#### Masking the Subtelomeric Begions
+#### Masking the Subtelomeric Regions
 
 In addition to paralogous gene mapping we need to mask the subtelomeric regions. Came to this conclusion from looking at some of our early _Pv_ genotype calls that looked great everywhere except in the telomeres. For both species, I selected all the hypervariable gene families in PlasmoDB then looked at it in the "Genome View". For those telomeres with lots of paralogous family members, I just totally removed that telomere all the wan until the paralogs thinned out.
