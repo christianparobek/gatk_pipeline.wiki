@@ -1,3 +1,5 @@
+#### Masking Paralogous Gene Families
+
 Hypervariable and highly paralogous genes should be filtered from our genome. DN discovered that there are six especially complex gene families - _msp3_, _pvfam-c_, _vir_, SERA, _msp7_, and _pvstp_. 
 
 To filter these genes (and their associated intervals) from our VCF files, I searched PlasmoDB on 2014-09-08 using the following approaches:
@@ -18,3 +20,7 @@ We also want to do the same for the 3D7. So exclude VARs, STEVORs, and RIFINs:
 * Go through and validate each result by hand, removing any that don't belong to these families.
 
 For both SAL1 and 3D7, we want to get this list of highly paralogous genes into the GATK `.intervals` format.
+
+#### Masking the subtelomeric regions
+
+In addition to paralogous gene mapping we need to mask the subtelomeric regions. Came to this conclusion from looking at some of our early _Pv_ genotype calls that looked great everywhere except in the telomeres. For both species, I selected all the hypervariable gene families in PlasmoDB then looked at it in the "Genome View". For those telomeres with lots of paralogous family members, I just totally removed that telomere all the wan until the paralogs thinned out.
