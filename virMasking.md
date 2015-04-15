@@ -10,7 +10,7 @@ To filter these genes (and their associated intervals) from our VCF files, I sea
 
 Next, I excluded all non-chromosomal genes (with contig names AAKM*, n=254), and filtered my VCF against these intervals with GATK's [`SelectVariants -XL interval.list`](https://github.com/parasitehunter/gatk_pipeline/wiki/SelectVariants).
 
-We also want to do the same for the other species. So exclude VARs, STEVORs, and RIFINs:
+We also want to do the same for the 3D7. So exclude VARs, STEVORs, and RIFINs:
 
 1. Search for "var"
 * Search for "stevor"
